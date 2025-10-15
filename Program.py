@@ -1,5 +1,6 @@
+from saludo import saludo
 print("Saludo")
-#TODO
+saludo()
 
 print("Calculo")
 #TODO
